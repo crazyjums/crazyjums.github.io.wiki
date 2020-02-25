@@ -1,0 +1,1 @@
+![微信公众号](https://cdn.jsdelivr.net/gh/crazyjums/crazyjums.github.io@master/images/wechataccount.jpg)
