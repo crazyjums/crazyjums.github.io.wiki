@@ -42,8 +42,10 @@ When you enter the `https://api.github.com` in your Browser, you will see the re
 #### No. one:
 If you want to search a number of repositories of python, you can see the following example:
 ```
-## in the terminal
+## in the terminal line:
 curl -i https://api.gitub.com/search/repositories?q=python
+## in your browser, without the "curl -i"
+https://api.gitub.com/search/repositories?q=python
 ```
 ---
 
