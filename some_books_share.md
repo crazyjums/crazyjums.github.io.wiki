@@ -1,3 +1,5 @@
+[浏览网页版](https://jums.club/share)
+---
 ## 1 计算机相关电子书
 ### 1.1 Python编程:   
 - [Effective_Python_编写高质量Python代码的59个有效方法_印刷版](https://cdn.jsdelivr.net/gh/crazyjums/MarkdownPic@master/pdf/Effective_Python_编写高质量Python代码的59个有效方法_印刷版.pdf)    
