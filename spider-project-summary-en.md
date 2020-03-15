@@ -1,5 +1,5 @@
 ![](https://cdn.jsdelivr.net/gh/crazyjums/MarkdownPic@master/spider-summary/10019068.jpg)   
-[中文版本](https://github.com/crazyjums/crazyjums.github.io/spider-project-summary-cn)   
+[中文版本](https://github.com/crazyjums/crazyjums.github.io/wiki/spider-project-summary-cn)   
 ## 1 For Primer
 |     Project Name          |             Project Profile                |
 | -------------------- | ----------------------------------- |
