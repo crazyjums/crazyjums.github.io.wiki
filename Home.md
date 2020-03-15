@@ -63,4 +63,9 @@
 - 写博客（将一些自己在编程或学习中遇到的错误以及解决错误的方法和方法写成博客，与大家分享）| [CSDN](https://blog.csdn.net/qq_33521184) | [简书](https://www.jianshu.com/u/1d387abad37a) | [知乎](https://www.zhihu.com/people/zhu-hong-gen) | [DIY BLOG](https://jums.club/) | [豆瓣主页](https://www.douban.com/people/jums/)
 
 ### 6 其他
+#### 6.1 微信公众号
+![微信公众号](https://cdn.jsdelivr.net/gh/crazyjums/crazyjums.github.io@master/images/wechataccount.jpg)
+#### 6.2 作者
 <img src="https://cdn.jsdelivr.net/gh/crazyjums/crazyjums.github.io@master/images/author.jpg" width="207" height="290" alt="朱洪根" />
+
+
