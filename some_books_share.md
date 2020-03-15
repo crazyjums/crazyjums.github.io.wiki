@@ -85,6 +85,7 @@
 - [Effective_Java中文版_第2版_精装版](https://crazyjums.coding.net/s/9b2efb54-6c14-46b8-b3a8-43c30835c0e8)    
 - [自己动手写网络爬虫-Java_印刷版](https://crazyjums.coding.net/s/6cfd5baa-71f1-4619-a03a-230ca18ffceb)
 - [Effective Java 中文版 第三版](https://cdn.jsdelivr.net/gh/crazyjums/crazyjums.github.io@master/images/article/pdf/effectivejava.pdf)
+- [Java 编程思想](https://github.com/LingCoder/OnJava8)
 
 ## 2 文学电子书
 ### 2.1 国内文学
