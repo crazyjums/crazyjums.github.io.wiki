@@ -1,8 +1,14 @@
 
 ### pron website:
 - [tom168](https://github.com/aduncletom168/adlisty)
-- [PronHub](https://pronhub.com)
+- [PronHub](https://pronhub.com) | [Pornotube](https://www.pornotube.com/)
 - [xvideos](https://www.xvideos.com/)
+- [pornotube](https://www.pornotube.com/)
+- 草榴社區： [Website-1](https://o00p.com/)  | [Website-2](http://t66y.com/index.php)
+- [Brazzers](https://Brazzers.com)
+- [Redtube](https://www.redtube.com/)
+- [Xtube](https://www.xtube.com/)
+- [Xhamster](https://xhamster.com/)
 
 ### Most Used   
 <a href="https://www.google.com/" target="_blank"><img class="logo-sm" src="https://www.fanqiangzhe.com/images/icons/logo-google.png"/></a>
