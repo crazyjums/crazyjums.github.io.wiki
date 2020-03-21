@@ -1,7 +1,7 @@
 
 ### pron website:
 - [tom168](https://github.com/aduncletom168/adlisty)
-- [PronHub](https://pronhub.com) | [Pornotube](https://www.pornotube.com/)
+- [PornHub](https://pornhub.com) | [Pornotube](https://www.pornotube.com/)
 - [xvideos](https://www.xvideos.com/)
 - [pornotube](https://www.pornotube.com/)
 - 草榴社區： [Website-1](https://o00p.com/)  | [Website-2](http://t66y.com/index.php)
